@@ -1,0 +1,13 @@
+[project]
+name = "colis-packing-mvp"
+version = "0.1.0"
+description = "MVP d'optimisation de rangement de colis (3D bin packing) avec UI Streamlit"
+requires-python = ">=3.9"
+dependencies = [
+    "streamlit",
+    "plotly",
+    "pandas",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
